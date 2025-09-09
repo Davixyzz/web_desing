@@ -1,0 +1,154 @@
+/* ==========================================================
+   RESET BÁSICO — Remove margens e paddings padrão do navegador
+   ========================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Adição útil para controle de layout */
+}
+
+/* ==========================================================
+   BODY — Estilo global do corpo da página
+   ========================================================== */
+body {
+    font-family: Arial, sans-serif;       /* Fonte principal */
+    background-color: #f8f9fa;            /* Fundo cinza claro */
+    color: #343a40;                       /* Texto cinza escuro */
+    line-height: 1.6;                     /* Espaçamento vertical */
+    padding: 20px;                        /* Espaço nas bordas da página */
+    max-width: 960px;                     /* Largura máxima */
+    margin: auto;                         /* Centralizar conteúdo */
+}
+
+/* ==========================================================
+   TÍTULO PRINCIPAL H1
+   ========================================================== */
+h1 {
+    font-size: 2.5em;                     /* Tamanho relativo */
+    color: saddlebrown;                   /* Cor marrom */
+    text-align: center;                   /* Centralizado */
+    text-transform: uppercase;            /* Letras maiúsculas */
+    letter-spacing: 2px;                  /* Espaço entre letras */
+    margin-bottom: 20px;                  /* Espaço abaixo */
+}
+
+/* ==========================================================
+   SUBTÍTULOS H3 (Ingredientes, Modo de Preparo)
+   ========================================================== */
+h3 {
+    color: #4a4a4a;                                  /* Cinza escuro */
+    border-left: 4px solid darkgoldenrod;            /* Detalhe visual */
+    padding-left: 10px;                              /* Espaço da borda */
+    margin-top: 30px;                                /* Espaço acima */
+    margin-bottom: 10px;
+}
+
+/* ==========================================================
+   PARÁGRAFO DE DESCRIÇÃO
+   ========================================================== */
+.descricao {
+    font-style: italic;              /* Texto em itálico */
+    color: #6c757d;                  /* Cinza claro */
+    margin: 15px 0 25px;             /* Espaço superior/inferior */
+    text-align: center;              /* Centralizado para destaque */
+}
+
+/* ==========================================================
+   LISTAS — UL E OL
+   ========================================================== */
+ul, ol {
+    padding-left: 20px;              /* Recuo interno */
+    margin-bottom: 20px;
+}
+
+/* Itens da lista */
+li {
+    margin-bottom: 8px;              /* Espaço entre os itens */
+    line-height: 1.4;
+}
+
+/* ==========================================================
+   LINKS — ESPECIAL PARA "Voltar ao Início"
+   ========================================================== */
+p a {
+    text-decoration: none;           /* Remove sublinhado */
+    color: darkgoldenrod;            /* Cor dourada */
+    font-weight: bold;               /* Destaque */
+    transition: color 0.3s ease;     /* Suavidade ao passar o mouse */
+}
+
+/* Hover no link */
+p a:hover {
+    color: goldenrod;
+}
+
+/* ==========================================================
+   LINHA HORIZONTAL (HR)
+   ========================================================== */
+hr {
+    border: 0;                       /* Remove borda padrão */
+    height: 1px;                     /* Espessura */
+    background-color: #e0e0e0;       /* Cor da linha */
+    margin: 30px 0;                  /* Espaço acima/abaixo */
+}
+
+/* ==========================================================
+   TABELA NUTRICIONAL
+   ========================================================== */
+table {
+    width: 100%;                     /* Largura total */
+    border-collapse: collapse;       /* Junta as bordas */
+    margin: 20px 0;                  /* Espaço externo */
+}
+
+/* Cabeçalho da tabela */
+th {
+    background-color: saddlebrown;   /* Fundo marrom */
+    color: #ffffff;                  /* Texto branco */
+    padding: 12px;
+    text-align: left;
+}
+
+/* Células de dados */
+td {
+    border: 1px solid #dee2e6;       /* Borda fina */
+    padding: 10px;
+    text-align: center;
+}
+
+/* Linhas pares com cor de fundo diferente */
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* ==========================================================
+   MELHORIAS EXTRAS
+   ========================================================== */
+
+/* Responsividade básica */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    th, td {
+        font-size: 0.9em;
+        padding: 8px;
+    }
+
+    .descricao {
+        font-size: 0.95em;
+    }
+}
+
+/* Estilo extra para tabelas com legenda (caso use futuramente) */
+caption {
+    caption-side: top;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #444;
+}
